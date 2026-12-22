@@ -1,27 +1,19 @@
-/* AI Runs on Data: one stylesheet for every page. Light by default, dark when the OS asks. */
+/* AI Runs on Data: brand palette from the logo and banners (navy, teal, cyan), Poppins. */
 :root {
-  --bg: #fbfbfa;
-  --surface: #ffffff;
-  --ink: #0f172a;
-  --muted: #5b6474;
-  --line: #e5e7eb;
-  --accent: #0f766e;
-  --accent-soft: #e6f4f2;
+  color-scheme: dark;
+  --bg: #0f1729;
+  --bg-deep: #0b1120;
+  --surface: #141e35;
+  --ink: #f1f5f9;
+  --muted: #94a3b8;
+  --line: #22304a;
+  --accent: #13b8a6;
+  --cyan: #22d3ee;
+  --accent-soft: rgba(19, 184, 166, 0.12);
   --radius: 12px;
   --max: 1080px;
-  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0b0f14;
-    --surface: #121821;
-    --ink: #e7ecf2;
-    --muted: #97a3b4;
-    --line: #232c38;
-    --accent: #2dd4bf;
-    --accent-soft: #0f2a2a;
-  }
 }
 
 * { box-sizing: border-box; }
@@ -29,7 +21,8 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: var(--font);
-  background: var(--bg);
+  background: radial-gradient(1200px 600px at 20% 0%, #15233f 0%, transparent 60%), linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%) fixed;
+  background-color: var(--bg-deep);
   color: var(--ink);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -47,9 +40,10 @@ img { max-width: 100%; display: block; }
   border-bottom: 1px solid var(--line);
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
-.brand { font-weight: 700; color: var(--ink); letter-spacing: -0.01em; white-space: nowrap; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; white-space: nowrap; }
+.brand img { width: 34px; height: 34px; }
+.brand b { color: var(--accent); font-weight: 700; }
 .brand:hover { text-decoration: none; }
-.brand .dot { color: var(--accent); }
 .nav { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
 .nav a {
   color: var(--muted); font-size: 0.93rem; padding: 6px 10px; border-radius: 8px;
@@ -72,7 +66,8 @@ img { max-width: 100%; display: block; }
 }
 .btn:hover { text-decoration: none; border-color: var(--accent); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-@media (prefers-color-scheme: dark) { .btn.primary { color: #04201d; } }
+.btn.primary { color: #062a26; }
+.btn.primary:hover { background: #17cdb8; }
 
 /* Sections */
 section { padding: 48px 0; }
@@ -167,3 +162,14 @@ pre {
 .byline:hover { text-decoration: none; }
 .byline .avatar { border-width: 2px; }
 @media (max-width: 720px) { .profile { flex-direction: column; gap: 8px; } .profile .avatar { width: 112px; height: 112px; } }
+
+/* Brand hero: text left, logo artwork right, like the banners */
+.hero.brandhero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px; align-items: center; }
+.hero.brandhero h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); max-width: none; font-weight: 700; }
+.hero.brandhero h1 span { color: var(--accent); }
+.hero .tagline { font-size: 1.25rem; color: #cbd5e1; margin: 0 0 12px; }
+.hero .stack { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; color: var(--cyan); margin: 0 0 28px; }
+/* Fade the artwork's square background into the page so no box edge shows. */
+.hero .art { width: 100%; max-width: 400px; justify-self: center; -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 72%); mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 72%); }
+@media (max-width: 860px) { .hero.brandhero { grid-template-columns: minmax(0, 1fr); } .hero .art { display: none; } }
+h1, h2, h3 { font-weight: 600; }
