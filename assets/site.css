@@ -170,6 +170,67 @@ pre {
 .hero .tagline { font-size: 1.25rem; color: #cbd5e1; margin: 0 0 12px; }
 .hero .stack { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; color: var(--cyan); margin: 0 0 28px; }
 /* Fade the artwork's square background into the page so no box edge shows. */
-.hero .art { width: 100%; max-width: 400px; justify-self: center; -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 72%); mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 72%); }
+.hero .art { position: relative; width: 100%; max-width: 400px; justify-self: center; animation: float 7s ease-in-out infinite; }
+.hero .art img { width: 100%; -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 72%); mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 72%); }
+.hero .art .pulse { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 @media (max-width: 860px) { .hero.brandhero { grid-template-columns: minmax(0, 1fr); } .hero .art { display: none; } }
 h1, h2, h3 { font-weight: 600; }
+
+/* ---------- Motion ---------- */
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes shimmer { to { background-position: 200% 0; } }
+@keyframes drift { 0% { transform: translate3d(0, 0, 0); } 50% { transform: translate3d(4%, 3%, 0); } 100% { transform: translate3d(0, 0, 0); } }
+@keyframes glow { 0%, 100% { opacity: .25; transform: scale(.85); } 50% { opacity: .7; transform: scale(1.15); } }
+
+/* Ambient light drifting behind the page */
+body::before {
+  content: ""; position: fixed; inset: -20%; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(40% 35% at 25% 20%, rgba(19, 184, 166, .10), transparent 70%),
+    radial-gradient(35% 30% at 80% 60%, rgba(34, 211, 238, .08), transparent 70%);
+  animation: drift 30s ease-in-out infinite;
+}
+
+/* Header logo: soft pulsing glow */
+.markwrap { position: relative; display: inline-flex; }
+.markwrap::before { content: ""; position: absolute; inset: -8px; border-radius: 50%; background: radial-gradient(circle, rgba(34, 211, 238, .55), transparent 65%); animation: glow 3.2s ease-in-out infinite; }
+.markwrap img { position: relative; }
+.brand:hover .markwrap img { transform: rotate(-8deg) scale(1.08); transition: transform .3s ease; }
+
+/* "AI" in the hero title shimmers between teal and cyan */
+.hero.brandhero h1 span {
+  background: linear-gradient(90deg, #13b8a6 0%, #22d3ee 50%, #13b8a6 100%); background-size: 200% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 5s linear infinite;
+}
+
+/* Hero content rises in on load, one line after another */
+.brandhero > div > * { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+.brandhero > div > *:nth-child(2) { animation-delay: .08s; }
+.brandhero > div > *:nth-child(3) { animation-delay: .16s; }
+.brandhero > div > *:nth-child(4) { animation-delay: .24s; }
+.brandhero > div > *:nth-child(5) { animation-delay: .32s; }
+.brandhero > div > *:nth-child(6) { animation-delay: .40s; }
+.brandhero .art { animation: rise .9s .2s cubic-bezier(.2, .7, .2, 1) both, float 7s 1.1s ease-in-out infinite; }
+
+/* Scroll reveal (only when the script runs, so content is never hidden without it) */
+.js .rv { opacity: 0; transform: translateY(22px); transition: opacity .7s cubic-bezier(.2, .7, .2, 1), transform .7s cubic-bezier(.2, .7, .2, 1); }
+.js .rv.in { opacity: 1; transform: none; }
+
+/* Hover: cards lift with a teal glow, buttons get a soft shine */
+.card { transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+a.card:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 18px 40px -20px rgba(19, 184, 166, .45); }
+.btn { position: relative; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.btn:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 10px 24px -12px rgba(19, 184, 166, .6); }
+.btn::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .25), transparent); transform: skewX(-20deg); transition: left .6s ease; }
+.btn:hover::after { left: 120%; }
+.socials a, .nav a { transition: color .2s ease, background .2s ease, border-color .2s ease; }
+.avatar { transition: transform .3s ease; }
+.byline:hover .avatar { transform: scale(1.08); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .hero .art .pulse { display: none; }
+  .js .rv { opacity: 1; transform: none; }
+  .hero.brandhero h1 span { color: var(--accent); background: none; }
+}
