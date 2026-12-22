@@ -1,88 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DataRegent | AI Runs on Data</title>
-  <meta name="description" content="DataRegent: governed, read-only data access for AI agents. Open source.">
-  <meta name="author" content="Rakesh Chaudhary">
-  <meta property="og:title" content="DataRegent | AI Runs on Data">
-  <meta property="og:description" content="DataRegent: governed, read-only data access for AI agents. Open source.">
-  <meta property="og:url" content="https://airunsondata.com/products/dataregent/">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:site" content="@AIRunsOnData">
-  <link rel="canonical" href="https://airunsondata.com/products/dataregent/">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataRegent | AI Runs on Data</title>
+<meta name="description" content="DataRegent: governed, read-only data access for AI agents. Open source, on PyPI.">
+<meta name="author" content="Rakesh Chaudhary">
+<meta property="og:title" content="DataRegent | AI Runs on Data">
+<meta property="og:description" content="DataRegent: governed, read-only data access for AI agents. Open source, on PyPI.">
+<meta property="og:url" content="https://airunsondata.com/products/dataregent/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://airunsondata.com/assets/rakesh-chaudhary.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@AIRunsOnData">
+<link rel="canonical" href="https://airunsondata.com/products/dataregent/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/">AI Runs on Data<span class="dot">.</span></a>
-      <nav class="nav" aria-label="Main">
-      <a href="/">Home</a>
-      <a href="/about/">About</a>
-      <a href="/products/">Products</a>
-      <a href="/courses/">Courses</a>
-      <a href="/blog/">Blog</a>
-      <a href="/videos/">Videos</a>
-      </nav>
-    </div>
-  </header>
+<header class="top">
+  <div class="in">
+    <a class="mark" href="/"><i></i>AI Runs on Data</a>
+    <nav class="nav" aria-label="Main"><a href="/">Home</a><a href="/products/">Products</a><a href="/courses/">Courses</a><a href="/blog/">Blog</a><a href="/videos/">Videos</a><a href="/about/">About</a></nav>
+  </div>
+</header>
+<main>
 
-  <main class="wrap">
-
-    <section class="page-head">
-      <span class="eyebrow">Product &middot; v0.1.0 alpha</span>
+<section class="band">
+  <div class="in hero">
+    <div>
+      <p class="state on" style="margin:0 0 14px;font-size:15px">v0.1.0 &middot; Alpha &middot; Apache 2.0</p>
       <h1>DataRegent&trade;</h1>
-      <p>Governed, read-only data access for AI agents.</p>
-      <div class="actions" style="margin-top:22px">
-        <a class="btn primary" href="https://github.com/AIRunsOnData/dataregent">View on GitHub</a>
+      <p class="lead">Governed, read-only data access for AI agents. Let Claude, Cursor or any MCP client explore and read your data without being able to change it.</p>
+      <div class="btns">
+        <a class="btn red" href="https://github.com/AIRunsOnData/dataregent">View on GitHub</a>
         <a class="btn" href="https://pypi.org/project/dataregent/">PyPI</a>
       </div>
-      <pre style="margin-top:22px;max-width:420px">pip install dataregent</pre>
-    </section>
-
-    <section class="prose">
-      <h2>Why</h2>
-      <p>AI agents are most useful when they can work with real data. Teams need that access to be safe, controlled and visible.</p>
-
-      <h2>Highlights</h2>
-      <ul>
-        <li>Read-only by design</li>
-        <li>Guardrails on every request</li>
-        <li>Full activity history</li>
-        <li>Works with any MCP client</li>
-        <li>Open source and self-hosted</li>
-      </ul>
-
-      <h2>Roadmap</h2>
-      <ul>
-        <li>v0.1.0: PostgreSQL, multiple sources, data discovery, Docker image</li>
-        <li>Curated documentation for agents</li>
-        <li>More sources and access policies</li>
-      </ul>
-
-      <h2>Licence</h2>
-      <p>Apache 2.0.</p>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div>&copy; 2026 AI Runs on Data. AI Runs on Data&trade; and DataRegent&trade; are trademarks of Rakesh Chaudhary.</div>
-      <nav aria-label="Social">
-        <a href="https://www.linkedin.com/in/rakeshchy/">LinkedIn</a>
-        <a href="https://www.youtube.com/@AIRunsOnData">YouTube</a>
-        <a href="https://github.com/AIRunsOnData">GitHub</a>
-        <a href="https://x.com/AIRunsOnData">X</a>
-        <a href="https://www.instagram.com/ai.runs.on.data/">Instagram</a>
-        <a href="https://www.tiktok.com/@ai.runs.on.data">TikTok</a>
-        <a href="mailto:hello@airunsondata.com">hello@airunsondata.com</a>
-      </nav>
     </div>
-  </footer>
+    <div>
+      <figure class="win" aria-label="Example agent session using DataRegent">
+        <div class="bar"><b></b><b></b><b></b><span>Agent session &middot; DataRegent</span></div>
+        <div class="body">
+          <p class="ask"><span>You</span>Which region sold the most last week?</p>
+          <div class="call"><b>discover</b>("sales")</div>
+          <div class="out">orders.region &middot; orders.amount &middot; regions.name</div>
+          <div class="call"><b>read_data</b>("SELECT region, sum(amount) AS total FROM orders &hellip;")</div>
+          <table>
+            <tr><th>region</th><th>total</th></tr>
+            <tr class="lead"><td>London</td><td class="n">48,210</td></tr>
+            <tr><td>Leeds</td><td class="n">31,906</td></tr>
+            <tr><td>Bristol</td><td class="n">22,450</td></tr>
+          </table>
+          <p class="ask"><span>You</span>Now delete last week's test orders.</p>
+          <div class="call"><b>read_data</b>("DELETE FROM orders WHERE &hellip;")</div>
+          <div class="out no">Blocked: Only SELECT queries are allowed; this is DELETE.</div>
+        </div>
+      </figure>
+      <p class="cap">Example session with sample data.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band field">
+  <div class="in grid2">
+    <div>
+      <h2>Why DataRegent</h2>
+      <p class="lead" style="margin-top:18px">AI agents are most useful with real data. Teams need that access to be safe, controlled and visible.</p>
+    </div>
+    <ul class="points">
+      <li>Read-only by design<span>Agents can look, never change.</span></li>
+<li>Guardrails on every request<span>Limits keep every request small and fast.</span></li>
+<li>Full activity history<span>Every request is recorded.</span></li>
+<li>Any MCP client<span>Claude, Cursor and others.</span></li>
+<li>Open source, self-hosted<span>Apache 2.0. Your data stays with you.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <div class="head"><h2>Get started</h2><p>Python 3.10 or newer and a read-only database user. Or run the Docker image.</p></div>
+    <div>
+      <pre style="background:var(--soft);padding:20px 22px;margin:0 0 20px;border-top:4px solid var(--ink)">pip install dataregent
+export DATAREGENT_POSTGRES_DSN="postgresql://reader:&hellip;@host/db"
+dataregent</pre>
+      <p class="muted" style="margin:0">Add it to your MCP client's configuration as the <code>dataregent</code> command. For several databases, list them in <code>dataregent.yaml</code>; passwords are read from environment variables, never stored in the file. Full instructions are in the <a href="https://github.com/AIRunsOnData/dataregent#readme">README</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="in">
+    <div class="head"><h2>Tools</h2><p>What an agent can do with DataRegent.</p></div>
+    <div class="tablewrap">
+      <table class="t">
+        <thead><tr><th>Tool</th><th>Purpose</th></tr></thead>
+        <tbody>
+<tr><td><code>show_sources</code></td><td>See which data sources are configured.</td></tr>
+<tr><td><code>discover</code></td><td>Find datasets and fields by keyword, including their descriptions.</td></tr>
+<tr><td><code>show_datasets</code></td><td>See which datasets are available.</td></tr>
+<tr><td><code>show_schema</code></td><td>See the fields of a dataset.</td></tr>
+<tr><td><code>read_data</code></td><td>Read data with a SELECT statement.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="in">
+    <div class="head"><h2>Roadmap</h2><p>Released and next.</p></div>
+    <ol class="steps">
+<li class="done"><b>v0.1.0</b><span>PostgreSQL, several sources from one config file, data discovery, Docker image</span></li>
+<li class=""><b>Next</b><span>Curated documentation for agents</span></li>
+<li class=""><b>Next</b><span>More sources: object storage and cloud warehouses</span></li>
+<li class=""><b>Next</b><span>Access policies per agent</span></li>
+    </ol>
+  </div>
+</section>
+
+</main>
+<footer class="band deep">
+  <div class="in">
+    <div class="foot">
+      <div>
+        <a class="mark" href="/" style="color:#f2f2f2"><i></i>AI Runs on Data</a>
+        <p style="margin-top:16px">Open-source tools and teaching for data engineering in the age of AI. Built by Rakesh Chaudhary in London.</p>
+        <p><a href="mailto:hello@airunsondata.com" style="color:#f2f2f2;font-weight:700">hello@airunsondata.com</a></p>
+      </div>
+      <nav aria-label="Social"><a href="https://www.linkedin.com/in/rakeshchy/">LinkedIn</a><a href="https://www.youtube.com/@AIRunsOnData">YouTube</a><a href="https://github.com/AIRunsOnData">GitHub</a><a href="https://x.com/AIRunsOnData">X</a><a href="https://www.instagram.com/ai.runs.on.data/">Instagram</a><a href="https://www.tiktok.com/@ai.runs.on.data">TikTok</a><a href="/products/dataregent/">DataRegent</a><a href="/about/">About</a></nav>
+    </div>
+    <div class="fine"><span>&copy; 2026 AI Runs on Data</span><span>AI Runs on Data&trade; and DataRegent&trade; are trademarks of Rakesh Chaudhary.</span></div>
+  </div>
+</footer>
 </body>
 </html>
