@@ -1,158 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Runs on Data</title>
-<meta name="description" content="Open-source tools and teaching for data engineering in the age of AI, by Rakesh Chaudhary.">
-<meta name="author" content="Rakesh Chaudhary">
-<meta property="og:title" content="AI Runs on Data">
-<meta property="og:description" content="Open-source tools and teaching for data engineering in the age of AI, by Rakesh Chaudhary.">
-<meta property="og:url" content="https://airunsondata.com/">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://airunsondata.com/assets/rakesh-chaudhary.jpg">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:site" content="@AIRunsOnData">
-<link rel="canonical" href="https://airunsondata.com/">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Runs on Data</title>
+  <meta name="description" content="Data engineering for the AI era: open-source tools, courses, tutorials and videos by Rakesh Chaudhary.">
+  <meta name="author" content="Rakesh Chaudhary">
+  <meta property="og:title" content="AI Runs on Data">
+  <meta property="og:description" content="Data engineering for the AI era: open-source tools, courses, tutorials and videos by Rakesh Chaudhary.">
+  <meta property="og:url" content="https://airunsondata.com/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@AIRunsOnData">
+  <link rel="canonical" href="https://airunsondata.com/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<header class="top">
-  <div class="in">
-    <a class="mark" href="/"><i></i>AI Runs on Data</a>
-    <nav class="nav" aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/products/">Products</a><a href="/courses/">Courses</a><a href="/blog/">Blog</a><a href="/videos/">Videos</a><a href="/about/">About</a></nav>
-  </div>
-</header>
-<main>
-
-<section class="band">
-  <div class="in hero">
-    <div>
-      <a class="by" href="/about/"><img src="/assets/rakesh-chaudhary.jpg" alt="" width="52" height="52"><span><strong>Rakesh Chaudhary</strong>Data engineer &middot; London</span></a>
-      <h1>Safe, useful AI starts with the data it can reach.</h1>
-      <p class="lead">AI Runs on Data builds open-source tools that connect AI agents to real data with guardrails, and teaches the data engineering behind them.</p>
-      <div class="btns">
-        <a class="btn red" href="/products/dataregent/">Meet DataRegent</a>
-        <a class="btn" href="/about/">About me</a>
-      </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">AI Runs on Data<span class="dot">.</span></a>
+      <nav class="nav" aria-label="Main">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/about/">About</a>
+      <a href="/products/">Products</a>
+      <a href="/courses/">Courses</a>
+      <a href="/blog/">Blog</a>
+      <a href="/videos/">Videos</a>
+      </nav>
     </div>
-    <div>
-      <figure class="win" aria-label="Example agent session using DataRegent">
-        <div class="bar"><b></b><b></b><b></b><span>Agent session &middot; DataRegent</span></div>
-        <div class="body">
-          <p class="ask"><span>You</span>Which region sold the most last week?</p>
-          <div class="call"><b>discover</b>("sales")</div>
-          <div class="out">orders.region &middot; orders.amount &middot; regions.name</div>
-          <div class="call"><b>read_data</b>("SELECT region, sum(amount) AS total FROM orders &hellip;")</div>
-          <table>
-            <tr><th>region</th><th>total</th></tr>
-            <tr class="lead"><td>London</td><td class="n">48,210</td></tr>
-            <tr><td>Leeds</td><td class="n">31,906</td></tr>
-            <tr><td>Bristol</td><td class="n">22,450</td></tr>
-          </table>
-          <p class="ask"><span>You</span>Now delete last week's test orders.</p>
-          <div class="call"><b>read_data</b>("DELETE FROM orders WHERE &hellip;")</div>
-          <div class="out no">Blocked: Only SELECT queries are allowed; this is DELETE.</div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="hero">
+      <span class="eyebrow">Data engineering &middot; AI &middot; Open source</span>
+      <h1>AI is only as good as the data it can reach.</h1>
+      <a class="byline" href="/about/"><img class="avatar" src="/assets/rakesh-chaudhary.jpg" alt="Rakesh Chaudhary" width="44" height="44"><span><strong>Rakesh Chaudhary</strong><br>Data Engineer &middot; London</span></a>
+      <p class="lead">I'm Rakesh Chaudhary, a data engineer in London. AI Runs on Data is where I build open-source tools that connect AI to real data safely, and teach the data engineering behind them.</p>
+      <div class="actions">
+        <a class="btn primary" href="/about/">About me</a>
+        <a class="btn" href="/products/dataregent/">See DataRegent</a>
+        <a class="btn" href="https://www.youtube.com/@AIRunsOnData">Watch on YouTube</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Products</h2><a href="/products/">All products &rarr;</a></div>
+      <div class="grid">
+      <a class="card" href="/products/dataregent/">
+        <span class="tag">v0.1.0 &middot; Alpha</span>
+        <h3>DataRegent&trade;</h3>
+        <p>Governed, read-only data access for AI agents. Open source.</p>
+        <span class="more">Learn more &rarr;</span>
+      </a>
+        <div class="card">
+          <span class="tag muted">Planned</span>
+          <h3>More tools for AI and data</h3>
+          <p>DataRegent is the first of a family of open-source tools for teams putting AI on top of their data.</p>
         </div>
-      </figure>
-      <p class="cap">Example session with sample data.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band field">
-  <div class="in grid2">
-    <div>
-      <h2>DataRegent&trade;</h2>
-      <p class="lead" style="margin-top:18px">Governed, read-only data access for AI agents. The first product from AI Runs on Data, now on PyPI.</p>
-      <pre>pip install dataregent</pre>
-      <div class="btns">
-        <a class="btn light" href="/products/dataregent/">How it works</a>
-        <a class="btn light" href="https://github.com/AIRunsOnData/dataregent">GitHub</a>
       </div>
-    </div>
-    <ul class="points">
-      <li>Read-only by design<span>Agents can look, never change.</span></li>
-<li>Guardrails on every request<span>Limits keep every request small and fast.</span></li>
-<li>Full activity history<span>Every request is recorded.</span></li>
-<li>Any MCP client<span>Claude, Cursor and others.</span></li>
-<li>Open source, self-hosted<span>Apache 2.0. Your data stays with you.</span></li>
-    </ul>
-  </div>
-</section>
+    </section>
 
-<section class="band">
-  <div class="in me">
-    <img class="photo" src="/assets/rakesh-chaudhary.jpg" alt="Rakesh Chaudhary" width="260" height="455">
-    <div>
-      <div class="head" style="grid-template-columns:minmax(0,1fr)">
-        <h2>Built by a working data engineer</h2>
-        <p>I build production data platforms on AWS and GCP: Spark, Airflow, dbt, BigQuery and Redshift. AI Runs on Data is where I share tools and lessons from that work.</p>
-      </div>
-      <div class="figs">
-        <div><b>7<em>+</em></b><span>years building production data systems</span></div>
-        <div><b>2</b><span>clouds in production: AWS and GCP</span></div>
-        <div><b>MSc</b><span>Data Science, University of Greenwich, with Distinction</span></div>
-      </div>
-      <div class="btns"><a class="btn" href="/about/">Experience and projects</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" style="background:var(--soft)">
-  <div class="in">
-    <div class="head"><h2>Learn</h2><p>Courses, tutorials and videos on the data engineering that AI depends on.</p></div>
-    <div class="rows">
-      <a class="row" href="/courses/">
-          <div><h3>Courses</h3><span class="state">Coming soon</span></div>
-          <p>Hands-on courses on Python, SQL, Spark, Airflow and building data systems for AI.</p>
-          <span class="go">Courses &rarr;</span>
+    <section>
+      <div class="section-head"><h2>Learn</h2></div>
+      <div class="grid">
+        <a class="card" href="/courses/">
+          <span class="tag muted">Coming soon</span>
+          <h3>Courses</h3>
+          <p>Structured, hands-on courses on Python, SQL, PySpark, Airflow and building data systems for AI.</p>
+          <span class="more">Courses &rarr;</span>
         </a>
-<a class="row" href="/blog/">
-          <div><h3>Blog</h3><span class="state">Coming soon</span></div>
-          <p>Practical write-ups from real work: pipelines, warehouses, data quality and AI agents.</p>
-          <span class="go">Read &rarr;</span>
+        <a class="card" href="/blog/">
+          <span class="tag muted">Coming soon</span>
+          <h3>Blog and tutorials</h3>
+          <p>Practical write-ups from real data engineering work: pipelines, warehouses, data quality and AI agents.</p>
+          <span class="more">Read the blog &rarr;</span>
         </a>
-<a class="row" href="/videos/">
-          <div><h3>Videos</h3><span class="state on">On YouTube</span></div>
-          <p>Explainers and build-alongs on YouTube, with short tips on Instagram and TikTok.</p>
-          <span class="go">Watch &rarr;</span>
+        <a class="card" href="/videos/">
+          <span class="tag">YouTube</span>
+          <h3>Videos</h3>
+          <p>Short explainers and build-along videos on data engineering and AI.</p>
+          <span class="more">Watch &rarr;</span>
         </a>
-    </div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="in">
-    <div class="head"><h2>Follow along</h2><p>New tools, tutorials and videos are announced here first.</p></div>
-    <div class="links">
-      <a href="https://www.linkedin.com/in/rakeshchy/">LinkedIn<span>Rakesh Chaudhary</span></a>
-<a href="https://www.youtube.com/@AIRunsOnData">YouTube<span>@AIRunsOnData</span></a>
-<a href="https://github.com/AIRunsOnData">GitHub<span>AIRunsOnData</span></a>
-<a href="https://x.com/AIRunsOnData">X<span>@AIRunsOnData</span></a>
-<a href="https://www.instagram.com/ai.runs.on.data/">Instagram<span>@ai.runs.on.data</span></a>
-<a href="https://www.tiktok.com/@ai.runs.on.data">TikTok<span>@ai.runs.on.data</span></a>
-    </div>
-  </div>
-</section>
-
-</main>
-<footer class="band deep">
-  <div class="in">
-    <div class="foot">
-      <div>
-        <a class="mark" href="/" style="color:#f2f2f2"><i></i>AI Runs on Data</a>
-        <p style="margin-top:16px">Open-source tools and teaching for data engineering in the age of AI. Built by Rakesh Chaudhary in London.</p>
-        <p><a href="mailto:hello@airunsondata.com" style="color:#f2f2f2;font-weight:700">hello@airunsondata.com</a></p>
       </div>
-      <nav aria-label="Social"><a href="https://www.linkedin.com/in/rakeshchy/">LinkedIn</a><a href="https://www.youtube.com/@AIRunsOnData">YouTube</a><a href="https://github.com/AIRunsOnData">GitHub</a><a href="https://x.com/AIRunsOnData">X</a><a href="https://www.instagram.com/ai.runs.on.data/">Instagram</a><a href="https://www.tiktok.com/@ai.runs.on.data">TikTok</a><a href="/products/dataregent/">DataRegent</a><a href="/about/">About</a></nav>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Follow along</h2></div>
+      <div class="socials">
+  <a href="https://www.linkedin.com/in/rakeshchy/">LinkedIn</a>
+  <a href="https://www.youtube.com/@AIRunsOnData">YouTube</a>
+  <a href="https://github.com/AIRunsOnData">GitHub</a>
+  <a href="https://x.com/AIRunsOnData">X</a>
+  <a href="https://www.instagram.com/ai.runs.on.data/">Instagram</a>
+  <a href="https://www.tiktok.com/@ai.runs.on.data">TikTok</a>
+  <a href="mailto:hello@airunsondata.com">Email</a>
+</div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>&copy; 2026 AI Runs on Data. AI Runs on Data&trade; and DataRegent&trade; are trademarks of Rakesh Chaudhary.</div>
+      <nav aria-label="Social">
+        <a href="https://www.linkedin.com/in/rakeshchy/">LinkedIn</a>
+        <a href="https://www.youtube.com/@AIRunsOnData">YouTube</a>
+        <a href="https://github.com/AIRunsOnData">GitHub</a>
+        <a href="https://x.com/AIRunsOnData">X</a>
+        <a href="https://www.instagram.com/ai.runs.on.data/">Instagram</a>
+        <a href="https://www.tiktok.com/@ai.runs.on.data">TikTok</a>
+        <a href="mailto:hello@airunsondata.com">hello@airunsondata.com</a>
+      </nav>
     </div>
-    <div class="fine"><span>&copy; 2026 AI Runs on Data</span><span>AI Runs on Data&trade; and DataRegent&trade; are trademarks of Rakesh Chaudhary.</span></div>
-  </div>
-</footer>
+  </footer>
 </body>
 </html>
