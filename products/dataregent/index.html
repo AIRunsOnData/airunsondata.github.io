@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DataRegent | AI Runs on Data</title>
-  <meta name="description" content="DataRegent: safe, read-only, audited access for AI agents to your company's data. Open-source MCP server.">
+  <meta name="description" content="DataRegent: governed, read-only data access for AI agents. Open source.">
   <meta name="author" content="Rakesh Chaudhary">
   <meta property="og:title" content="DataRegent | AI Runs on Data">
-  <meta property="og:description" content="DataRegent: safe, read-only, audited access for AI agents to your company's data. Open-source MCP server.">
+  <meta property="og:description" content="DataRegent: governed, read-only data access for AI agents. Open source.">
   <meta property="og:url" content="https://airunsondata.com/products/dataregent/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
@@ -36,7 +36,7 @@
     <section class="page-head">
       <span class="eyebrow">Product &middot; In development</span>
       <h1>DataRegent&trade;</h1>
-      <p>Safe, read-only, audited access for AI agents to your company's data.</p>
+      <p>Governed, read-only data access for AI agents.</p>
       <div class="actions" style="margin-top:22px">
         <a class="btn primary" href="https://github.com/AIRunsOnData/dataregent">View on GitHub</a>
         <a class="btn" href="https://github.com/AIRunsOnData/dataregent#quick-start">Quick start</a>
@@ -44,28 +44,24 @@
     </section>
 
     <section class="prose">
-      <h2>The problem</h2>
-      <p>AI agents are most useful when they can look at real data, but giving an agent database credentials is risky: one bad query can change data, lock a table or run for hours, and afterwards nobody can say what it did.</p>
+      <h2>Why</h2>
+      <p>AI agents are most useful when they can work with real data. Teams need that access to be safe, controlled and visible.</p>
 
-      <h2>What DataRegent does</h2>
-      <p>DataRegent is a Model Context Protocol (MCP) server that sits between an AI agent and your database and makes every call:</p>
+      <h2>Highlights</h2>
       <ul>
-        <li><strong>Read-only, twice over.</strong> A SQL gate accepts a single SELECT and nothing else, and every query also runs in a read-only database transaction, so the database refuses writes even if the gate were bypassed.</li>
-        <li><strong>Bounded.</strong> Every query has a statement timeout and a row limit.</li>
-        <li><strong>Audited.</strong> Every tool call is logged with its arguments, outcome and duration.</li>
-      </ul>
-
-      <h2>Tools</h2>
-      <ul>
-        <li><code>list_tables</code>: list schemas and tables.</li>
-        <li><code>describe_table</code>: columns, types and nullability.</li>
-        <li><code>execute_query</code>: run a read-only SELECT with limits.</li>
+        <li>Read-only by design</li>
+        <li>Guardrails on every request</li>
+        <li>Full activity history</li>
+        <li>Works with any MCP client</li>
+        <li>Open source and self-hosted</li>
       </ul>
 
       <h2>Roadmap</h2>
       <ul>
-        <li>v0.1 (January 2027): PostgreSQL, SQL gate, audit log, PyPI package.</li>
-        <li>Next: several connections from one config file, Docker image, automatic data catalog and search, S3.</li>
+        <li>v0.1 (January 2027): PostgreSQL, PyPI package</li>
+        <li>Multiple data sources, Docker image</li>
+        <li>Data discovery for agents</li>
+        <li>More sources and access policies</li>
       </ul>
 
       <h2>Licence</h2>
