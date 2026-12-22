@@ -1,0 +1,24 @@
+name: archive
+
+on:
+  workflow_dispatch:
+
+jobs:
+  wayback:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Save pages to the Wayback Machine
+        run: |
+          for u in \
+            https://airunsondata.com/ \
+            https://airunsondata.com/about/ \
+            https://airunsondata.com/products/dataregent/ \
+            https://github.com/AIRunsOnData/dataregent \
+            https://pypi.org/project/dataregent/; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 120 -L "https://web.archive.org/save/$u")
+            echo "$code $u"
+            sleep 20
+          done
+          for u in airunsondata.com airunsondata.com/about/ airunsondata.com/products/dataregent/ github.com/AIRunsOnData/dataregent pypi.org/project/dataregent/; do
+            curl -s --max-time 60 "https://archive.org/wayback/available?url=$u"; echo
+          done
