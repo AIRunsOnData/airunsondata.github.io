@@ -12,21 +12,21 @@ jobs:
           for u in \
             https://airunsondata.com/ \
             https://airunsondata.com/about/ \
-            https://airunsondata.com/products/dataregent/ \
+            https://airunsondata.com/projects/dataregent/ \
             https://github.com/AIRunsOnData/dataregent \
             https://pypi.org/project/dataregent/ \
-            https://airunsondata.com/products/ \
-            https://airunsondata.com/products/flowregent/ \
+            https://airunsondata.com/projects/ \
+            https://airunsondata.com/projects/flowregent/ \
             https://github.com/AIRunsOnData/flowregent \
             https://pypi.org/project/flowregent/ \
-            https://airunsondata.com/products/reportregent/ \
+            https://airunsondata.com/projects/reportregent/ \
             https://github.com/AIRunsOnData/reportregent \
-            https://airunsondata.com/products/testregent/ \
+            https://airunsondata.com/projects/testregent/ \
             https://github.com/AIRunsOnData/testregent; do
             code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 120 -L "https://web.archive.org/save/$u")
             echo "$code $u"
             sleep 20
           done
-          for u in airunsondata.com airunsondata.com/about/ airunsondata.com/products/dataregent/ github.com/AIRunsOnData/dataregent pypi.org/project/dataregent/ airunsondata.com/products/flowregent/ github.com/AIRunsOnData/flowregent pypi.org/project/flowregent/ airunsondata.com/products/reportregent/ github.com/AIRunsOnData/reportregent airunsondata.com/products/testregent/ github.com/AIRunsOnData/testregent; do
+          for u in airunsondata.com airunsondata.com/about/ airunsondata.com/projects/dataregent/ github.com/AIRunsOnData/dataregent pypi.org/project/dataregent/ airunsondata.com/projects/flowregent/ github.com/AIRunsOnData/flowregent pypi.org/project/flowregent/ airunsondata.com/projects/reportregent/ github.com/AIRunsOnData/reportregent airunsondata.com/projects/testregent/ github.com/AIRunsOnData/testregent; do
             curl -s --max-time 60 "https://archive.org/wayback/available?url=$u"; echo
           done
