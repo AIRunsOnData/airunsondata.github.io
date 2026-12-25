@@ -164,9 +164,12 @@ body::before {
 .menu > li > a, .menu > li > button { position: relative; }
 .menu > li > a:hover { text-decoration: none; }
 .mega a.item:hover, .mega .foot-link:hover, .sheet a:hover { text-decoration: none; }
-.mega.list { width: 400px; }
-.mega.list .mega-in { grid-template-columns: 1fr; gap: 2px; }
-.mega.list a.item { padding: 10px 14px; }
+.mega.list { width: 290px; }
+.mega.list .mega-in { grid-template-columns: 1fr; gap: 0; padding: 8px; }
+.mega.list a.item { padding: 8px 12px; gap: 1px; }
+.mega.list a.item b { font-size: .9rem; }
+.mega.list a.item > span { font-size: .78rem; padding-left: 16px; }
+.mega.list .foot-link { padding: 9px 12px; font-size: .82rem; margin-top: 4px; }
 .tools { display: flex; align-items: center; gap: 10px; margin-left: 8px; }
 .tools .yt { padding: 9px 16px; font-size: .86rem; }
 .search-btn {
