@@ -341,7 +341,6 @@ a.card:hover .more span { transform: translateX(5px); }
 /* Bento: featured project large, the rest around it */
 .bento { display: grid; gap: 18px; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-flow: dense; }
 .bento .feature { grid-column: span 2; grid-row: span 2; padding: 30px; gap: 12px; }
-.bento .wide { grid-column: span 2; }
 .feature-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .kicker { font-family: var(--mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); }
 .feature h3 { font-size: 1.6rem; letter-spacing: -0.02em; margin-top: 4px; }
@@ -354,6 +353,7 @@ a.card:hover .more span { transform: translateX(5px); }
 .checks.two { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px 24px; }
 @media (max-width: 900px) {
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento .wide { grid-column: span 2; }
   .bento .feature { grid-row: auto; }
 }
 @media (max-width: 640px) {
@@ -644,6 +644,7 @@ a.card:hover .more span { transform: translateX(5px); }
 .strip-head .link:hover span { transform: translateX(4px); }
 .tiles { display: grid; gap: 14px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tiles.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .tile {
   --mx: 50%; --my: 50%; position: relative; isolation: isolate; display: flex; flex-direction: column; gap: 6px; padding: 18px 18px 20px; border-radius: 14px; color: var(--ink);
   border: 1px solid transparent;
@@ -660,7 +661,8 @@ a.card:hover .more span { transform: translateX(5px); }
 .st::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--faint); }
 .st.live { color: var(--teal-2); }
 .st.live::before { background: #2dd4bf; box-shadow: 0 0 8px #2dd4bf; animation: blink 2s infinite; }
-@media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .tiles, .tiles.three { grid-template-columns: minmax(0, 1fr); } .strip-head .rule { display: none; } }
+@media (max-width: 1000px) { .tiles.five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .tiles, .tiles.five { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .tiles, .tiles.three, .tiles.five { grid-template-columns: minmax(0, 1fr); } .strip-head .rule { display: none; } }
 
 .tile:hover, .strip-head .link:hover { text-decoration: none; }

@@ -19,6 +19,8 @@ jobs:
             https://airunsondata.com/projects/flowregent/ \
             https://github.com/AIRunsOnData/flowregent \
             https://pypi.org/project/flowregent/ \
+            https://airunsondata.com/projects/teamregent/ \
+            https://github.com/AIRunsOnData/teamregent \
             https://airunsondata.com/projects/reportregent/ \
             https://github.com/AIRunsOnData/reportregent \
             https://airunsondata.com/projects/testregent/ \
@@ -27,6 +29,6 @@ jobs:
             echo "$code $u"
             sleep 20
           done
-          for u in airunsondata.com airunsondata.com/about/ airunsondata.com/projects/dataregent/ github.com/AIRunsOnData/dataregent pypi.org/project/dataregent/ airunsondata.com/projects/flowregent/ github.com/AIRunsOnData/flowregent pypi.org/project/flowregent/ airunsondata.com/projects/reportregent/ github.com/AIRunsOnData/reportregent airunsondata.com/projects/testregent/ github.com/AIRunsOnData/testregent; do
+          for u in airunsondata.com airunsondata.com/about/ airunsondata.com/projects/dataregent/ github.com/AIRunsOnData/dataregent pypi.org/project/dataregent/ airunsondata.com/projects/flowregent/ github.com/AIRunsOnData/flowregent pypi.org/project/flowregent/ airunsondata.com/projects/teamregent/ github.com/AIRunsOnData/teamregent airunsondata.com/projects/reportregent/ github.com/AIRunsOnData/reportregent airunsondata.com/projects/testregent/ github.com/AIRunsOnData/testregent; do
             curl -s --max-time 60 "https://archive.org/wayback/available?url=$u"; echo
           done
