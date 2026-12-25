@@ -6,6 +6,7 @@
   <title>Videos | AI Runs on Data</title>
   <meta name="description" content="Data engineering and AI videos from the AI Runs on Data YouTube channel.">
   <meta name="author" content="Rakesh Chaudhary">
+  <meta name="theme-color" content="#0b1120">
   <meta property="og:title" content="Videos | AI Runs on Data">
   <meta property="og:description" content="Data engineering and AI videos from the AI Runs on Data YouTube channel.">
   <meta property="og:url" content="https://airunsondata.com/videos/">
@@ -23,21 +24,35 @@
   <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-  <header class="site-header">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar site-header">
     <div class="wrap">
       <a class="brand" href="/"><span class="markwrap"><img src="/assets/brand/logo-mark.png" alt="" width="34" height="34"></span><span><b>AI</b> Runs on Data</span></a>
-      <nav class="nav" aria-label="Main">
-      <a href="/">Home</a>
-      <a href="/about/">About</a>
-      <a href="/projects/">Projects</a>
-      <a href="/tutorials/">Tutorials</a>
-      <a href="/courses/">Courses</a>
-      <a href="/videos/" aria-current="page">Videos</a>
-      </nav>
+      <ul class="menu" aria-label="Main">
+        <li><a href="/about/">About</a></li>
+        <li class="has-mega"><button type="button" aria-expanded="false">Projects <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+          <div class="mega list"><div class="mega-in"><a class="item stagger" href="/projects/dataregent/"><b><span class="dot live"></span>DataRegent&trade;</b><span>Governed, read-only data access for AI agents.</span></a><a class="item stagger" href="/projects/flowregent/"><b><span class="dot"></span>FlowRegent&trade;</b><span>The AI workflow engine that learns from every run.</span></a><a class="item stagger" href="/projects/reportregent/"><b><span class="dot"></span>ReportRegent&trade;</b><span>Automated reporting for your data warehouse, with CI/CD built in.</span></a><a class="item stagger" href="/projects/testregent/"><b><span class="dot"></span>TestRegent&trade;</b><span>The testing suite that proves its own tests.</span></a><a class="foot-link stagger" href="/projects/"><span>All projects</span><span aria-hidden="true">&rarr;</span></a></div></div></li>
+        <li class="has-mega"><button type="button" aria-expanded="false">Learn <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+          <div class="mega list"><div class="mega-in"><a class="item stagger" href="/tutorials/python/"><b><span class="dot live"></span>Python from Scratch</b><span>68 free lessons, from first principles to PySpark and Airflow.</span></a><a class="item stagger" href="/tutorials/data-engineering/"><b><span class="dot live"></span>Data Engineering from Scratch</b><span>32 free lessons, from databases to the lakehouse.</span></a><a class="item stagger" href="/courses/"><b><span class="dot"></span>Courses</b><span>Structured, hands-on courses. Coming soon.</span></a><a class="item stagger" href="/videos/"><b><span class="dot live"></span>Videos</b><span>Explainers and build-alongs on YouTube.</span></a><a class="foot-link stagger" href="/tutorials/"><span>All tutorials</span><span aria-hidden="true">&rarr;</span></a></div></div></li>
+        <li><a href="/videos/" aria-current="page">Videos</a></li>
+      </ul>
+      <div class="tools">
+        <button class="search-btn" type="button" data-palette aria-label="Search the site"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M21.7 20.3 18 16.6A9 9 0 1 0 16.6 18l3.7 3.7a1 1 0 0 0 1.4-1.4ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="label">Search</span><kbd class="kbd-k">Ctrl K</kbd></button>
+        <a class="btn primary yt" href="https://www.youtube.com/@AIRunsOnData">YouTube</a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Open menu"><span></span><span></span></button>
+      </div>
     </div>
   </header>
+  <nav class="sheet" id="sheet" aria-label="Menu">
+    <a href="/">Home <span aria-hidden="true">&rarr;</span></a>
+    <a href="/about/">About <span aria-hidden="true">&rarr;</span></a>
+    <details><summary>Projects <span aria-hidden="true">+</span></summary><a href="/projects/dataregent/">DataRegent</a><a href="/projects/flowregent/">FlowRegent</a><a href="/projects/reportregent/">ReportRegent</a><a href="/projects/testregent/">TestRegent</a><a href="/projects/">All projects</a></details>
+    <details><summary>Learn <span aria-hidden="true">+</span></summary><a href="/tutorials/">Tutorials</a><a href="/tutorials/python/">Python from Scratch</a><a href="/tutorials/data-engineering/">Data Engineering from Scratch</a><a href="/courses/">Courses</a></details>
+    <a href="/videos/" aria-current="page">Videos <span aria-hidden="true">&rarr;</span></a>
+    <a href="https://www.youtube.com/@AIRunsOnData">YouTube <span aria-hidden="true">&nearr;</span></a>
+  </nav>
 
-  <main class="wrap">
+  <main class="wrap" id="main">
 
     <section class="page-head">
       <span class="eyebrow">Videos</span>
@@ -50,19 +65,19 @@
           <span class="tag">YouTube</span>
           <h3>@AIRunsOnData</h3>
           <p>Long-form tutorials and build-alongs.</p>
-          <span class="more">Open channel &rarr;</span>
+          <span class="more">Open channel <span aria-hidden="true">&rarr;</span></span>
         </a>
         <a class="card" href="https://www.instagram.com/ai.runs.on.data/">
           <span class="tag muted">Instagram</span>
           <h3>@ai.runs.on.data</h3>
           <p>Short tips and behind-the-scenes.</p>
-          <span class="more">Open Instagram &rarr;</span>
+          <span class="more">Open Instagram <span aria-hidden="true">&rarr;</span></span>
         </a>
         <a class="card" href="https://www.tiktok.com/@ai.runs.on.data">
           <span class="tag muted">TikTok</span>
           <h3>@ai.runs.on.data</h3>
           <p>Bite-size data engineering.</p>
-          <span class="more">Open TikTok &rarr;</span>
+          <span class="more">Open TikTok <span aria-hidden="true">&rarr;</span></span>
         </a>
       </div>
     </section>
@@ -71,18 +86,26 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <div>&copy; 2026 AI Runs on Data. Built by <a href="https://www.linkedin.com/in/rakeshchy/">Rakesh Chaudhary</a>. AI Runs on Data&trade;, DataRegent&trade;, FlowRegent&trade;, ReportRegent&trade; and TestRegent&trade; are trademarks of Rakesh Chaudhary.</div>
-      <nav aria-label="Social">
-        <a href="https://www.linkedin.com/in/rakeshchy/">LinkedIn</a>
-        <a href="https://www.youtube.com/@AIRunsOnData">YouTube</a>
-        <a href="https://github.com/AIRunsOnData">GitHub</a>
-        <a href="https://x.com/AIRunsOnData">X</a>
-        <a href="https://www.instagram.com/ai.runs.on.data/">Instagram</a>
-        <a href="https://www.tiktok.com/@ai.runs.on.data">TikTok</a>
-        <a href="mailto:hello@airunsondata.com">hello@airunsondata.com</a>
-      </nav>
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="/"><span class="markwrap"><img src="/assets/brand/logo-mark.png" alt="" width="30" height="30"></span><span><b>AI</b> Runs on Data</span></a>
+          <p>Data engineering for the AI era: open-source tools, courses, tutorials and videos.</p>
+          <a class="mail" href="mailto:hello@airunsondata.com">hello@airunsondata.com</a>
+        </div>
+        <div><h4>Explore</h4><ul><li><a href="/about/">About</a></li><li><a href="/projects/">Projects</a></li><li><a href="/tutorials/">Tutorials</a></li><li><a href="/courses/">Courses</a></li><li><a href="/videos/">Videos</a></li></ul></div>
+        <div><h4>Projects</h4><ul><li><a href="/projects/dataregent/">DataRegent</a></li><li><a href="/projects/flowregent/">FlowRegent</a></li><li><a href="/projects/reportregent/">ReportRegent</a></li><li><a href="/projects/testregent/">TestRegent</a></li></ul></div>
+        <div><h4>Follow</h4><ul><li><a href="https://www.linkedin.com/in/rakeshchy/">LinkedIn</a></li><li><a href="https://www.youtube.com/@AIRunsOnData">YouTube</a></li><li><a href="https://github.com/AIRunsOnData">GitHub</a></li><li><a href="https://x.com/AIRunsOnData">X</a></li><li><a href="https://www.instagram.com/ai.runs.on.data/">Instagram</a></li><li><a href="https://www.tiktok.com/@ai.runs.on.data">TikTok</a></li></ul></div>
+      </div>
+      <div class="foot-base">&copy; 2026 AI Runs on Data. Built by <a href="https://www.linkedin.com/in/rakeshchy/">Rakesh Chaudhary</a>. AI Runs on Data&trade;, DataRegent&trade;, FlowRegent&trade;, ReportRegent&trade; and TestRegent&trade; are trademarks of Rakesh Chaudhary.</div>
     </div>
   </footer>
+
+  <dialog class="palette" id="palette" aria-label="Search">
+    <div class="palette-input"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M21.7 20.3 18 16.6A9 9 0 1 0 16.6 18l3.7 3.7a1 1 0 0 0 1.4-1.4ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><input id="pal-q" type="search" placeholder="Search pages, projects and lessons" autocomplete="off" spellcheck="false" aria-controls="pal-results"><kbd>Esc</kbd></div>
+    <ul id="pal-results" role="listbox" aria-label="Results"></ul>
+    <div class="palette-foot"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>Enter</kbd> open</span><span class="count" id="pal-count"></span></div>
+  </dialog>
+  <button class="to-top" type="button" aria-label="Back to top"><svg class="ring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20"/><circle class="fill" cx="22" cy="22" r="20"/></svg><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
 <script src="/assets/motion.js" defer></script>
 </body>
 </html>
