@@ -672,3 +672,7 @@ a.card:hover .more span { transform: translateX(5px); }
 @media (max-width: 560px) { .tiles, .tiles.three, .tiles.five { grid-template-columns: minmax(0, 1fr); } .strip-head .rule { display: none; } }
 
 .tile:hover, .strip-head .link:hover { text-decoration: none; }
+.mega.list .subs { margin: -2px 0 4px 17px; padding-left: 8px; border-left: 1px solid rgba(34, 211, 238, .2); }
+.mega.list a.item.sub { padding: 6px 12px; }
+.mega.list a.item.sub b { font-size: .84rem; font-weight: 500; color: var(--muted); }
+.mega.list a.item.sub:hover b { color: var(--ink); }
