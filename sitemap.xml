@@ -9,6 +9,39 @@
   <url><loc>https://airunsondata.com/projects/reportregent/</loc></url>
   <url><loc>https://airunsondata.com/projects/testregent/</loc></url>
   <url><loc>https://airunsondata.com/tutorials/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/01-the-world-before-databases/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/02-inside-the-machine/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/03-meeting-the-database/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/04-joins-where-sql-becomes-relational/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/05-inside-the-database-the-machine-behind-the-curtain/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/06-nosql-when-the-relational-world-wasnt-enough/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/07-the-great-divide-oltp-vs-olap/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/08-data-warehouses-in-the-real-world/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/09-data-lakes-and-the-lakehouse/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/10-distributed-processing-and-apache-spark/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/11-streaming-systems-and-apache-kafka/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/12-orchestration-the-hidden-backbone/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/13-architecture-and-trade-offs/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/14-dimensional-modelling-in-depth/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/15-slowly-changing-dimensions-and-history/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/16-warehouse-sql-patterns/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/17-incremental-loading-and-merge-patterns/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/18-dbt-properly/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/19-tuning-warehouses-in-production/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/20-two-full-warehouse-designs-end-to-end/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/21-security-access-control-and-governance/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/22-data-quality-and-observability/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/23-data-contracts/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/24-cost-engineering-and-finops-for-data/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/25-databricks-and-the-lakehouse-in-depth/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/26-ml-and-ai-data-engineering/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/27-streaming-search-and-specialised-stores/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/28-infrastructure-as-code-and-kubernetes-for-data/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/29-the-senior-craft/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/30-advanced-sql-reference/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/31-deep-internals-reference/</loc></url>
+  <url><loc>https://airunsondata.com/tutorials/data-engineering/32-advanced-modelling/</loc></url>
   <url><loc>https://airunsondata.com/tutorials/python/</loc></url>
   <url><loc>https://airunsondata.com/tutorials/python/01-what-python-is-and-why-this-matters-before-any-code/</loc></url>
   <url><loc>https://airunsondata.com/tutorials/python/02-the-single-most-important-idea-in-python-the-object/</loc></url>
