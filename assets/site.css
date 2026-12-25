@@ -169,7 +169,10 @@ body::before {
 .mega.list a.item { padding: 8px 12px; gap: 1px; }
 .mega.list a.item b { font-size: .9rem; }
 .mega.list a.item > span { font-size: .78rem; padding-left: 16px; }
-.mega.list .foot-link { padding: 9px 12px; font-size: .82rem; margin-top: 4px; }
+.mega.list .foot-link { padding: 10px 12px 6px; font-size: .82rem; margin-top: 6px; border: 0; border-top: 1px solid rgba(148, 163, 184, .14); border-radius: 0; }
+.mega.list .foot-link:hover { background: none; }
+.mega.list .foot-link:hover span:last-child { transform: translateX(3px); }
+.mega.list .foot-link span:last-child { transition: transform .25s var(--ease); }
 .tools { display: flex; align-items: center; gap: 10px; margin-left: 8px; }
 .tools .yt { padding: 9px 16px; font-size: .86rem; }
 .search-btn {
