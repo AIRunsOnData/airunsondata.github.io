@@ -58,7 +58,7 @@
   };
   burger && burger.addEventListener("click", () => setSheet(!sheet.classList.contains("open")));
   sheet && sheet.addEventListener("click", (e) => { if (e.target.closest("a")) setSheet(false); });
-  addEventListener("keydown", (e) => { if (e.key === "Escape") { closeMegas(); setSheet(false); } });
+  if (!$("#palette")) addEventListener("keydown", (e) => { if (e.key === "Escape") { closeMegas(); setSheet(false); } });
   addEventListener("resize", () => { if (innerWidth > 900) setSheet(false); });
 
   // ---------- Copy buttons ----------
@@ -84,9 +84,10 @@
   const ICONS = { Pages: "#", Projects: "&#9670;", Links: "&nearr;" };
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const hi = (t, terms) => {
-    let out = esc(t);
-    for (const w of terms) if (w) out = out.replace(new RegExp(`(${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})`, "ig"), "<mark>$1</mark>");
-    return out;
+    const words = terms.filter(Boolean).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    if (!words.length) return esc(t);
+    // one pass over the raw text, so a later word never matches inside an earlier <mark> or an entity
+    return t.split(new RegExp(`(${words.join("|")})`, "ig")).map((s, i) => (i % 2 ? `<mark>${esc(s)}</mark>` : esc(s))).join("");
   };
   async function load() {
     if (data) return data;
@@ -173,7 +174,7 @@
       if ((e.key === "k" || e.key === "K") && (e.ctrlKey || e.metaKey)) { e.preventDefault(); pal.open ? pal.close() : openPalette(); }
       else if (e.key === "/" && !typing && !pal.open) { e.preventDefault(); openPalette(); }
       else if (e.key === "Escape" && pal.open) { e.preventDefault(); pal.close(); }
-      else if (e.key === "Escape") setSheet(false);
+      else if (e.key === "Escape") { closeMegas(); setSheet(false); }
     });
   }
 
@@ -329,7 +330,14 @@
       for (const p of nodes) { ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill(); }
     }
     size();
-    addEventListener("resize", () => { size(); if (still) frame(); });
+    let lastW = innerWidth;
+    addEventListener("resize", () => {
+      if (innerWidth === lastW) { // height only: keep the nodes, just fit the canvas
+        h = innerHeight; const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      } else { lastW = innerWidth; size(); }
+      if (still) frame();
+    });
     if (still) { frame(); return; }
     addEventListener("pointermove", (e) => { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
     document.addEventListener("pointerleave", () => { mouse.x = mouse.y = -9999; });

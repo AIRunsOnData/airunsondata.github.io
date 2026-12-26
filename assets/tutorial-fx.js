@@ -55,7 +55,11 @@
     }));
   };
   size();
-  addEventListener("resize", size);
+  let lastW = innerWidth;
+  addEventListener("resize", () => {
+    if (innerWidth === lastW) { h = innerHeight; const dpr = Math.min(devicePixelRatio || 1, 2); cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+    else { lastW = innerWidth; size(); }
+  });
   let on = !document.hidden;
   document.addEventListener("visibilitychange", () => { on = !document.hidden; if (on) requestAnimationFrame(frame); });
   function frame() {

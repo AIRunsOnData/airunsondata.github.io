@@ -1,0 +1,50 @@
+{
+ "lessons": [
+  {
+   "id": "jil7HEY3X5k",
+   "n": 1,
+   "title": "What Is Python and How Does It Work?",
+   "url": "https://www.youtube.com/watch?v=jil7HEY3X5k"
+  },
+  {
+   "id": "zyjJGD7_3B0",
+   "n": 2,
+   "title": "What Is an Object in Python? Everything Is One",
+   "url": "https://www.youtube.com/watch?v=zyjJGD7_3B0"
+  },
+  {
+   "id": "CfbvYPzoX3s",
+   "n": 3,
+   "title": "What Is a Variable in Python? It's Not a Box",
+   "url": "https://www.youtube.com/watch?v=CfbvYPzoX3s"
+  },
+  {
+   "id": "Jk83CnK4MiQ",
+   "n": 4,
+   "title": "What Is an Integer in Python? How Big Can It Get?",
+   "url": "https://www.youtube.com/watch?v=Jk83CnK4MiQ"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "NkPC6Q1abGw",
+   "title": "How does Python actually run your code?",
+   "url": "https://www.youtube.com/shorts/NkPC6Q1abGw"
+  },
+  {
+   "id": "GN6kNRxV5ls",
+   "title": "Everything in Python is an object. What does that mean?",
+   "url": "https://www.youtube.com/shorts/GN6kNRxV5ls"
+  },
+  {
+   "id": "Hgvd2xj6-UY",
+   "title": "A Python variable is not a box",
+   "url": "https://www.youtube.com/shorts/Hgvd2xj6-UY"
+  },
+  {
+   "id": "MwTwPADs8nw",
+   "title": "How big can a Python integer get?",
+   "url": "https://www.youtube.com/shorts/MwTwPADs8nw"
+  }
+ ]
+}

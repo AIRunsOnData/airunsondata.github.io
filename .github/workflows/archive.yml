@@ -3,6 +3,8 @@ name: archive
 on:
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   wayback:
     runs-on: ubuntu-latest
